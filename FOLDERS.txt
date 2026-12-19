@@ -1,0 +1,29 @@
+
+MySolution/                      ← リポジトリのルート（ここで claude を起動）
+├─ .claude/                      ← Claude Code のプロジェクト設定
+│  ├─ settings.json              # チームで共有する設定（許可するコマンド、フックなど）
+│  ├─ settings.local.json        # 個人用の設定（.gitignore に入れる）
+│  ├─ commands/                  # 自作のスラッシュコマンド（例: /build, /test）
+│  ├─ agents/                    # サブエージェントの定義
+│  └─ skills/                    # スキル
+├─ .mcp.json                     # MCP サーバーの設定（チーム共有）
+├─ CLAUDE.md                     # ソリューション全体への指示（いちばん大事）
+│
+├─ MySolution.sln（または .slnx）
+├─ Directory.Build.props         # 全プロジェクト共通のビルド設定
+├─ Directory.Packages.props      # NuGet のバージョンを一か所で管理
+├─ global.json                   # 使う .NET SDK のバージョンを固定
+├─ .editorconfig                 # コーディング規約（Claude もこれに従いやすくなる）
+├─ .gitignore
+│
+├─ src/
+│  ├─ MyApp.Web/
+│  │  ├─ MyApp.Web.csproj
+│  │  └─ CLAUDE.md               # このプロジェクトだけの指示（必要なときだけ）
+│  ├─ MyApp.Core/
+│  └─ MyApp.Infrastructure/
+├─ tests/
+│  ├─ MyApp.Core.Tests/
+│  └─ MyApp.Web.Tests/
+├─ docs/                         # 設計メモなど（CLAUDE.md から参照させてもよい）
+└─ scripts/                      # ビルドやデプロイ用のスクリプト
