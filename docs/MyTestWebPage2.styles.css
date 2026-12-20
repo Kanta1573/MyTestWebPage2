@@ -1,6 +1,6 @@
 /* /Pages/Index.cshtml.rz.scp.css */
 .welcome-title[b-61364fui8m] {
-    font-size: 3rem;
+    font-size: 2.5rem;
     font-weight: 700;
     color: #0d6efd;
 }
@@ -12,7 +12,7 @@
 }
 
 .qr-section[b-61364fui8m] {
-    margin-top: 2rem;
+    margin-top: 1rem;
 }
 
 /* QR コードと写真を横並びにする（スマホ幅でも 2 列のまま縮小） */
@@ -24,10 +24,23 @@
 }
 
 /* .qr-photo はタグヘルパーが出力しスコープ属性が付かないため ::deep を使う */
-.qr-code[b-61364fui8m],
+/* 1920x1080 画面のブラウザー表示領域（約 1920x940）に全体が収まるサイズ */
+/* 縦横比の異なる 2 枚の写真の高さをそろえる（幅は縦横比に合わせて自動） */
 .qr-images[b-61364fui8m]  .qr-photo {
-    flex: 0 1 240px;
-    width: 240px;
+    flex: 0 0 auto;
+    width: auto;
+    height: 260px;
+}
+
+@media (max-width: 576px) {
+    .qr-images[b-61364fui8m]  .qr-photo {
+        height: 180px;
+    }
+}
+
+.qr-code[b-61364fui8m] {
+    flex: 0 1 180px;
+    width: 180px;
     min-width: 0;
     height: auto;
 }
