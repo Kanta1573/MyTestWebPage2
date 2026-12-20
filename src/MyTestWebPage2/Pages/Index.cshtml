@@ -5,13 +5,16 @@
 }
 
 <div class="text-center">
-    <h1 class="welcome-title">Welcom Kanta1531 Page</h1>
+    <h1 class="welcome-title">Welcom Takeshi Kanno Test Page</h1>
 
     <section class="qr-section" aria-labelledby="qr-heading">
         <h2 id="qr-heading" class="h5">QR コード</h2>
         <div class="qr-images">
-            <img src="@Model.QrCodeDataUri" class="qr-code img-fluid" alt="@IndexModel.QrTargetUrl へのリンク QR コード" />
+            <img src="~/images/IMG_3288.JPEG" class="qr-photo img-fluid" width="2002" height="2669" alt="写真" />
             <img src="~/images/IMG_2886-2.JPEG" class="qr-photo img-fluid" width="446" height="685" alt="人物の写真" />
+        </div>
+        <div class="qr-images mt-3">
+            <img src="@Model.QrCodeDataUri" class="qr-code img-fluid" alt="@IndexModel.QrTargetUrl へのリンク QR コード" />
         </div>
         <p class="qr-url"><a href="@IndexModel.QrTargetUrl">@IndexModel.QrTargetUrl</a></p>
     </section>

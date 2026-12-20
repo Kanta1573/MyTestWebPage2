@@ -89,3 +89,10 @@ button.accept-policy[b-8yjtso8q5n] {
   white-space: nowrap;
   line-height: 60px;
 }
+
+.footer-note[b-8yjtso8q5n] {
+  margin: 0 0 0.5rem;
+  padding: 0 1rem;
+  line-height: 1.5;
+  white-space: normal;
+}

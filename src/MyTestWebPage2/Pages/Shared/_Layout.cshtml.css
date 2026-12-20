@@ -46,3 +46,10 @@ button.accept-policy {
   white-space: nowrap;
   line-height: 60px;
 }
+
+.footer-note {
+  margin: 0 0 0.5rem;
+  padding: 0 1rem;
+  line-height: 1.5;
+  white-space: normal;
+}
