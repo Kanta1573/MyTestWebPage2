@@ -66,3 +66,10 @@ button.accept-policy {
   line-height: 1.5;
   white-space: normal;
 }
+
+/* スマホ幅ではアイコンを 2 段目に置くため、行の高さを詰めてフッター全体の高さを保つ */
+@media (max-width: 575.98px) {
+  .footer-bar {
+    line-height: 30px;
+  }
+}

@@ -1,3 +1,44 @@
+/* /Pages/About.cshtml.rz.scp.css */
+/* 文章のかたまりをページ中央に置き、行は左揃えにする（書式は 性格.pdf の本文に合わせる） */
+.about-content[b-dov1q07ej6] {
+    max-width: 30rem;
+    margin: 0 auto;
+    font-size: 1.125rem;
+    line-height: 1.6;
+    text-align: left;
+}
+
+.about-content h3[b-dov1q07ej6],
+.about-content h4[b-dov1q07ej6] {
+    margin: 1.25rem 0 0.75rem;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+.about-content h3[b-dov1q07ej6] {
+    font-size: 1.5rem;
+}
+
+.about-content h4[b-dov1q07ej6] {
+    font-size: 1.25rem;
+}
+
+.about-content p[b-dov1q07ej6] {
+    margin-bottom: 1rem;
+}
+
+.about-content ul[b-dov1q07ej6] {
+    margin-bottom: 1rem;
+    padding-left: 2.25rem;
+}
+
+.about-content li[b-dov1q07ej6] {
+    margin-bottom: 0.5rem;
+}
+
+.about-content .sns-lead[b-dov1q07ej6] {
+    margin-top: 2rem;
+}
 /* /Pages/Index.cshtml.rz.scp.css */
 .qr-section[b-61364fui8m] {
     margin-top: 1rem;
@@ -115,4 +156,16 @@ button.accept-policy[b-8yjtso8q5n] {
   padding: 0 1rem;
   line-height: 1.5;
   white-space: normal;
+}
+
+/* スマホ幅ではアイコンを 2 段目に置くため、行の高さを詰めてフッター全体の高さを保つ */
+@media (max-width: 575.98px) {
+  .footer-bar[b-8yjtso8q5n] {
+    line-height: 30px;
+  }
+}
+/* /Pages/Shared/_SnsLinks.cshtml.rz.scp.css */
+.sns-links[b-jgh2nvt2re] {
+    display: flex;
+    gap: 0.75rem;
 }
