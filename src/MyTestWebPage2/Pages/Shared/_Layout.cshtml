@@ -1,4 +1,10 @@
-﻿<!DOCTYPE html>
+﻿@{
+    // 表示中のページのメニューリンクを強調する
+    var currentPage = ViewContext.RouteData.Values["page"] as string;
+    string? ActiveClass(string page) => currentPage == page ? "active" : null;
+    string? AriaCurrent(string page) => currentPage == page ? "page" : null;
+}
+<!DOCTYPE html>
 <html lang="ja">
 <head>
     <meta charset="utf-8" />
@@ -10,27 +16,26 @@
     <link rel="stylesheet" href="~/MyTestWebPage2.styles.css" asp-append-version="true" />
 </head>
 <body>
-    <header>
-        <nav class="navbar navbar-expand-sm navbar-toggleable-sm navbar-light bg-white border-bottom box-shadow mb-3">
-            <div class="container">
-                <a class="navbar-brand" asp-area="" asp-page="/Index">MyTestWebPage2</a>
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target=".navbar-collapse" aria-controls="navbarSupportedContent"
-                        aria-expanded="false" aria-label="Toggle navigation">
-                    <span class="navbar-toggler-icon"></span>
-                </button>
-                <div class="navbar-collapse collapse d-sm-inline-flex justify-content-between">
-                    <ul class="navbar-nav flex-grow-1">
-                        <li class="nav-item">
-                            <a class="nav-link text-dark" asp-area="" asp-page="/Index">Home</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link text-dark" asp-area="" asp-page="/Privacy">Privacy</a>
-                        </li>
-                    </ul>
-                </div>
-            </div>
-        </nav>
+    <header class="site-header text-center">
+        <div class="container">
+            <h1 class="welcome-title">Welcom Takeshi Kanno Test Page</h1>
+        </div>
     </header>
+    <nav class="border-bottom mb-3" aria-label="メインメニュー">
+        <div class="container">
+            <ul class="nav nav-pills justify-content-center py-2">
+                <li class="nav-item">
+                    <a class="nav-link @ActiveClass("/Index")" aria-current="@AriaCurrent("/Index")" asp-area="" asp-page="/Index">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link @ActiveClass("/About")" aria-current="@AriaCurrent("/About")" asp-area="" asp-page="/About">ABOUT</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link @ActiveClass("/Privacy")" aria-current="@AriaCurrent("/Privacy")" asp-area="" asp-page="/Privacy">Privacy</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
     <div class="container">
         <main role="main" class="pb-3">
             @RenderBody()

@@ -1,16 +1,4 @@
 /* /Pages/Index.cshtml.rz.scp.css */
-.welcome-title[b-61364fui8m] {
-    font-size: 2.5rem;
-    font-weight: 700;
-    color: #0d6efd;
-}
-
-@media (max-width: 576px) {
-    .welcome-title[b-61364fui8m] {
-        font-size: 2rem;
-    }
-}
-
 .qr-section[b-61364fui8m] {
     margin-top: 1rem;
 }
@@ -53,14 +41,33 @@
     margin-top: 0.5rem;
     word-break: break-all;
 }
+
+/* メッセージ表示時にレイアウトが動かないよう、1 行分の高さを確保する */
+.copy-status[b-61364fui8m] {
+    min-height: 1.5rem;
+    margin: 0.5rem 0 0;
+}
 /* /Pages/Shared/_Layout.cshtml.rz.scp.css */
 /* Please see documentation at https://learn.microsoft.com/aspnet/core/client-side/bundling-and-minification
 for details on configuring this project to bundle and minify static web assets. */
 
-a.navbar-brand[b-8yjtso8q5n] {
-  white-space: normal;
-  text-align: center;
-  word-break: break-all;
+/* ページ上部: 全ページ共通のタイトル */
+.site-header[b-8yjtso8q5n] {
+  padding: 1rem 0;
+  background-color: #f0f6ff;
+}
+
+.welcome-title[b-8yjtso8q5n] {
+  margin: 0;
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #0d6efd;
+}
+
+@media (max-width: 576px) {
+  .welcome-title[b-8yjtso8q5n] {
+    font-size: 2rem;
+  }
 }
 
 a[b-8yjtso8q5n] {

@@ -9,7 +9,7 @@ param(
 $ErrorActionPreference = 'Stop'
 
 # Route -> output file name
-$pages = [ordered]@{ '/' = 'index.html'; '/Privacy' = 'privacy.html' }
+$pages = [ordered]@{ '/' = 'index.html'; '/About' = 'about.html'; '/Privacy' = 'privacy.html' }
 $baseUrl = "http://localhost:$Port"
 
 $OutDir = [IO.Path]::GetFullPath($OutDir)

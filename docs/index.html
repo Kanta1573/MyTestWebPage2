@@ -9,33 +9,30 @@
     <link rel="stylesheet" href="MyTestWebPage2.styles.css" />
 </head>
 <body>
-    <header b-8yjtso8q5n>
-        <nav b-8yjtso8q5n class="navbar navbar-expand-sm navbar-toggleable-sm navbar-light bg-white border-bottom box-shadow mb-3">
-            <div b-8yjtso8q5n class="container">
-                <a class="navbar-brand" href="index.html">MyTestWebPage2</a>
-                <button b-8yjtso8q5n class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target=".navbar-collapse" aria-controls="navbarSupportedContent"
-                        aria-expanded="false" aria-label="Toggle navigation">
-                    <span b-8yjtso8q5n class="navbar-toggler-icon"></span>
-                </button>
-                <div b-8yjtso8q5n class="navbar-collapse collapse d-sm-inline-flex justify-content-between">
-                    <ul b-8yjtso8q5n class="navbar-nav flex-grow-1">
-                        <li b-8yjtso8q5n class="nav-item">
-                            <a class="nav-link text-dark" href="index.html">Home</a>
-                        </li>
-                        <li b-8yjtso8q5n class="nav-item">
-                            <a class="nav-link text-dark" href="privacy.html">Privacy</a>
-                        </li>
-                    </ul>
-                </div>
-            </div>
-        </nav>
+    <header b-8yjtso8q5n class="site-header text-center">
+        <div b-8yjtso8q5n class="container">
+            <h1 b-8yjtso8q5n class="welcome-title">Welcom Takeshi Kanno Test Page</h1>
+        </div>
     </header>
+    <nav b-8yjtso8q5n class="border-bottom mb-3" aria-label="メインメニュー">
+        <div b-8yjtso8q5n class="container">
+            <ul b-8yjtso8q5n class="nav nav-pills justify-content-center py-2">
+                <li b-8yjtso8q5n class="nav-item">
+                    <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+                </li>
+                <li b-8yjtso8q5n class="nav-item">
+                    <a class="nav-link" href="about.html">ABOUT</a>
+                </li>
+                <li b-8yjtso8q5n class="nav-item">
+                    <a class="nav-link" href="privacy.html">Privacy</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
     <div b-8yjtso8q5n class="container">
         <main b-8yjtso8q5n role="main" class="pb-3">
             
 <div b-61364fui8m class="text-center">
-    <h1 b-61364fui8m class="welcome-title">Welcom Takeshi Kanno Test Page</h1>
-
     <section b-61364fui8m class="qr-section" aria-label="QR コード">
         <div b-61364fui8m class="qr-images">
             <img src="images/IMG_3288.JPEG" class="qr-photo img-fluid" width="2000" height="2500" alt="写真" />
@@ -45,8 +42,11 @@
             <img b-61364fui8m src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAASgAAAEoAQAAAADDfFG0AAABYUlEQVR4nO2Zy27DQAwD/f8/naC7pF5ZBz0G8DhtYbtzIiQupVyv/1wXFEpQE3THb/rEta/1oN&#x2B;/J72F&#x2B;lBC0q3PVmrddwAqlVB17ZtVceUt1I0SV/ykeFBfKkdC1WKDOinhv6u6LNuNf0Hl&#x2B;dg&#x2B;t&#x2B;fj06kMF8vn9a&#x2B;7bAIlm49m1ItovHQ5qKjCTBMqPz30WoXaSuzItXN9UUmdab2gpIcMSiEsIsY4GqHs5I6o0Yg&#x2B;GJrfQ9W8GunKLuV7qKlEyRfOsTl9Q00lcgJStPfA3UI&#x2B;VOk01VhsJsocCTWVyGILr1dD1jwB1Zxc&#x2B;V6aVS&#x2B;DGkq0NbT8v&#x2B;4ooIYS1bjiMc5MqKmEi8xe76novMV4PFVDfeZULylOu6GHU2XaCQcrAyPUVKLtp3Opc5iHoNr3Q5FVc5CcekGlEtm1lu2kF1RpxbQuaTb9CypOBecuJ/65X4Wa3wSdLyiUoCbojtfP&#x2B;cQb/yQMjOLmlmAAAAAASUVORK5CYII=" class="qr-code img-fluid" alt="https://Kanta1573.github.io/MyTestWebPage2 へのリンク QR コード" />
         </div>
         <p b-61364fui8m class="qr-url"><a b-61364fui8m href="https://Kanta1573.github.io/MyTestWebPage2">https://Kanta1573.github.io/MyTestWebPage2</a></p>
+        <button b-61364fui8m type="button" id="copyUrlButton" class="btn btn-primary" data-copy-text="https://Kanta1573.github.io/MyTestWebPage2">URL をコピー</button>
+        <p b-61364fui8m id="copyUrlStatus" class="copy-status" role="status"></p>
     </section>
 </div>
+
 
         </main>
     </div>
@@ -65,5 +65,7 @@
     <script src="js/site.js"></script>
 
     
+    <script src="js/copy-url.js"></script>
+
 </body>
 </html>

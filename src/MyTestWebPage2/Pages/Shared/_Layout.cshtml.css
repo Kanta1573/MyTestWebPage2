@@ -1,10 +1,23 @@
 ﻿/* Please see documentation at https://learn.microsoft.com/aspnet/core/client-side/bundling-and-minification
 for details on configuring this project to bundle and minify static web assets. */
 
-a.navbar-brand {
-  white-space: normal;
-  text-align: center;
-  word-break: break-all;
+/* ページ上部: 全ページ共通のタイトル */
+.site-header {
+  padding: 1rem 0;
+  background-color: #f0f6ff;
+}
+
+.welcome-title {
+  margin: 0;
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #0d6efd;
+}
+
+@media (max-width: 576px) {
+  .welcome-title {
+    font-size: 2rem;
+  }
 }
 
 a {
