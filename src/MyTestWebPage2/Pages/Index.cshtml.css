@@ -21,7 +21,7 @@
 
 @media (max-width: 576px) {
     .qr-images ::deep .qr-photo {
-        height: 180px;
+        height: min(260px, 54vw);
     }
 }
 

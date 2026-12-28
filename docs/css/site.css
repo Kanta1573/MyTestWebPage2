@@ -21,6 +21,12 @@ body {
   margin-bottom: 120px;
 }
 
+/* 単語の途中での改行と、最終行に 1～2 文字だけ残る改行を防ぐ（未対応ブラウザーでは通常の改行になる） */
+main {
+  word-break: auto-phrase;
+  text-wrap: pretty;
+}
+
 .form-floating > .form-control-plaintext::placeholder, .form-floating > .form-control::placeholder {
   color: var(--bs-secondary-color);
   text-align: end;

@@ -1,18 +1,19 @@
 /* /Pages/About.cshtml.rz.scp.css */
-/* 文章のかたまりをページ中央に置き、行は左揃えにする（書式は 性格.pdf の本文に合わせる） */
+/* 文章のかたまりをページ中央に置き、行は左揃えにする（書式は 性格.pdf を基に行間を詰めたもの） */
 .about-content[b-dov1q07ej6] {
-    max-width: 30rem;
+    width: fit-content;
+    max-width: 100%;
     margin: 0 auto;
     font-size: 1.125rem;
-    line-height: 1.6;
+    line-height: 1.35;
     text-align: left;
 }
 
 .about-content h3[b-dov1q07ej6],
 .about-content h4[b-dov1q07ej6] {
-    margin: 1.25rem 0 0.75rem;
+    margin: 1rem 0 0.4rem;
     font-weight: 700;
-    line-height: 1.4;
+    line-height: 1.3;
 }
 
 .about-content h3[b-dov1q07ej6] {
@@ -24,20 +25,31 @@
 }
 
 .about-content p[b-dov1q07ej6] {
-    margin-bottom: 1rem;
+    margin-bottom: 0.6rem;
 }
 
 .about-content ul[b-dov1q07ej6] {
-    margin-bottom: 1rem;
+    margin-bottom: 0.6rem;
     padding-left: 2.25rem;
 }
 
 .about-content li[b-dov1q07ej6] {
-    margin-bottom: 0.5rem;
+    margin-bottom: 0.15rem;
 }
 
 .about-content .sns-lead[b-dov1q07ej6] {
-    margin-top: 2rem;
+    margin-top: 1.25rem;
+}
+
+/* スマホ幅では文字と字下げを少し小さくし、1 行に入る文字数を増やす */
+@media (max-width: 575.98px) {
+    .about-content[b-dov1q07ej6] {
+        font-size: 1rem;
+    }
+
+    .about-content ul[b-dov1q07ej6] {
+        padding-left: 1.25rem;
+    }
 }
 /* /Pages/Index.cshtml.rz.scp.css */
 .qr-section[b-61364fui8m] {
@@ -63,7 +75,7 @@
 
 @media (max-width: 576px) {
     .qr-images[b-61364fui8m]  .qr-photo {
-        height: 180px;
+        height: min(260px, 54vw);
     }
 }
 
@@ -100,15 +112,10 @@ for details on configuring this project to bundle and minify static web assets. 
 
 .welcome-title[b-8yjtso8q5n] {
   margin: 0;
-  font-size: 2.5rem;
+  /* 画面幅に合わせて縮小し、スマホ幅でも 1 行に収める */
+  font-size: clamp(1.25rem, 6.4vw, 2.5rem);
   font-weight: 700;
   color: #0d6efd;
-}
-
-@media (max-width: 576px) {
-  .welcome-title[b-8yjtso8q5n] {
-    font-size: 2rem;
-  }
 }
 
 a[b-8yjtso8q5n] {
@@ -162,6 +169,11 @@ button.accept-policy[b-8yjtso8q5n] {
 @media (max-width: 575.98px) {
   .footer-bar[b-8yjtso8q5n] {
     line-height: 30px;
+  }
+
+  .footer-note[b-8yjtso8q5n] {
+    padding: 0 0.25rem;
+    font-size: 0.75rem;
   }
 }
 /* /Pages/Shared/_SnsLinks.cshtml.rz.scp.css */

@@ -9,15 +9,10 @@ for details on configuring this project to bundle and minify static web assets. 
 
 .welcome-title {
   margin: 0;
-  font-size: 2.5rem;
+  /* 画面幅に合わせて縮小し、スマホ幅でも 1 行に収める */
+  font-size: clamp(1.25rem, 6.4vw, 2.5rem);
   font-weight: 700;
   color: #0d6efd;
-}
-
-@media (max-width: 576px) {
-  .welcome-title {
-    font-size: 2rem;
-  }
 }
 
 a {
@@ -71,5 +66,10 @@ button.accept-policy {
 @media (max-width: 575.98px) {
   .footer-bar {
     line-height: 30px;
+  }
+
+  .footer-note {
+    padding: 0 0.25rem;
+    font-size: 0.75rem;
   }
 }
