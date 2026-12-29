@@ -10,10 +10,6 @@
     <PackageReference Include="QRCoder" Version="1.9.0" />
   </ItemGroup>
 
-  <ItemGroup>
-    <Folder Include="images\" />
-  </ItemGroup>
-
   <!-- ビルド後: 静的 HTML としてソリューション直下の docs フォルダ（GitHub Pages 公開用）へ出力する（-p:ExportStaticSite=false でスキップ） -->
   <Target Name="ExportStaticSite" AfterTargets="Build" Condition="'$(ExportStaticSite)' != 'false' And '$(DesignTimeBuild)' != 'true'">
     <PropertyGroup>
